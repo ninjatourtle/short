@@ -1,0 +1,8 @@
+{
+  "name": "ClipGen AI Studio",
+  "description": "Профессиональный ИИ-инструмент для создания виральных Shorts и Reels из длинных YouTube видео с автоматическим кадрированием и субтитрами.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
